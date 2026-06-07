@@ -11,7 +11,7 @@ The project focused on understanding the legal, commercial, and transactional as
 ---
 
 ## Objectives
-
+S
 * Review and analyse finance documents.
 * Understand lender and borrower obligations.
 * Conduct legal and regulatory research.
